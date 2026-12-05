@@ -198,3 +198,10 @@ figcaption { text-align: center; color: var(--muted); margin-top: .8rem; font-si
 @media (max-width: 42rem) {
   .customize .customize-photo { order: 1; }
 }
+
+.timer-tick { position: absolute; top: -.36rem; right: -.48rem; min-width: 1.25rem; padding: .2rem; border-radius: 1rem; background: var(--cyan); color: var(--bg); font: 700 .75rem/1 system-ui; text-align: center; }
+.timer-hand { transform-origin: 12px 12px; }
+@media (prefers-reduced-motion: no-preference) {
+  .is-timing .timer-hand { animation: room-clock 1s linear infinite; }
+  @keyframes room-clock { to { transform: rotate(360deg); } }
+}
